@@ -5,7 +5,6 @@ import br.com.horacio.coopvote.domain.enums.OpcaoVoto;
 import java.time.LocalDateTime;
 
 /**
- * Resposta de voto registrado.
  *
  * @author Horacio Barros
  */

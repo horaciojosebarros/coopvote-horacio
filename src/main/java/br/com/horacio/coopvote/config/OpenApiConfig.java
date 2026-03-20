@@ -7,9 +7,6 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * Configuração do OpenAPI / Swagger.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

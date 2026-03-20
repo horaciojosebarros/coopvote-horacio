@@ -1,9 +1,6 @@
 package br.com.horacio.coopvote.client;
 
 /**
- * Utilitário para validação de CPF.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

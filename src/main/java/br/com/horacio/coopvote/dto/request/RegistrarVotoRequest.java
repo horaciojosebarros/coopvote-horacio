@@ -6,7 +6,6 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Pattern;
 
 /**
- * Requisição para registro de voto.
  *
  * @author Horacio Barros
  */

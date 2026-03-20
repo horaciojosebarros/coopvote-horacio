@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.exception;
 
 /**
- * Exceção base de negócio.
  *
  * @author Horacio Barros
  */

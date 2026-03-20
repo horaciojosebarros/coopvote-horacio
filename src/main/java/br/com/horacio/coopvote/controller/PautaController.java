@@ -10,10 +10,6 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 /**
- * Controller REST de pautas.
- *
- * Desenvolvido por Horacio Barros.
- *
  * @author Horacio Barros
  */
 @RestController

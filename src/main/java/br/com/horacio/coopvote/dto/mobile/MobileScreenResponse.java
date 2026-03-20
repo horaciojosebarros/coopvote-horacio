@@ -6,7 +6,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Estrutura de tela para o aplicativo mobile.
  *
  * @author Horacio Barros
  */

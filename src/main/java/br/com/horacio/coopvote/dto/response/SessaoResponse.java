@@ -5,7 +5,6 @@ import br.com.horacio.coopvote.domain.enums.StatusSessao;
 import java.time.LocalDateTime;
 
 /**
- * Resposta de sessão.
  *
  * @author Horacio Barros
  */

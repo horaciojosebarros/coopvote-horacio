@@ -6,7 +6,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 
 /**
- * Repositório de sessões de votação.
  *
  * @author Horacio Barros
  */

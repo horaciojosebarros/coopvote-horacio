@@ -10,9 +10,6 @@ import org.springframework.stereotype.Component;
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
- * Implementação fake do client de validação de CPF e permissão de voto.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

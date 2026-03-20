@@ -17,10 +17,6 @@ import jakarta.persistence.UniqueConstraint;
 import java.time.LocalDateTime;
 
 /**
- * Entidade de voto.
- *
- * Desenvolvido por Horacio Barros.
- *
  * @author Horacio Barros
  */
 @Entity

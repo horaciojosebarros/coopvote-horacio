@@ -10,9 +10,6 @@ import jakarta.persistence.Table;
 import java.time.LocalDateTime;
 
 /**
- * Entidade de pauta.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

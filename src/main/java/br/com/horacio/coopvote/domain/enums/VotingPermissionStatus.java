@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.domain.enums;
 
 /**
- * Status retornado pelo client fake de permissão de voto.
  *
  * @author Horacio Barros
  */

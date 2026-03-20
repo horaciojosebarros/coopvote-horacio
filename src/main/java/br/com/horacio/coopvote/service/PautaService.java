@@ -14,10 +14,6 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 /**
- * Serviço responsável pelas operações de pauta.
- *
- * Desenvolvido por Horacio Barros.
- *
  * @author Horacio Barros
  */
 @Service

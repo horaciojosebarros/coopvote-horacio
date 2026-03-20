@@ -15,9 +15,6 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Serviço que monta as telas JSON consumidas pelo aplicativo mobile.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

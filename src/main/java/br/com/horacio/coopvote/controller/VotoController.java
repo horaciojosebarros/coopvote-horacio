@@ -9,10 +9,6 @@ import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 /**
- * Controller REST de votos.
- *
- * Desenvolvido por Horacio Barros.
- *
  * @author Horacio Barros
  */
 @RestController

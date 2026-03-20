@@ -8,10 +8,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 /**
- * Controller REST de telas consumidas pelo cliente mobile.
- *
- * Desenvolvido por Horacio Barros.
- *
  * @author Horacio Barros
  */
 @RestController

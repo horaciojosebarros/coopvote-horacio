@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.dto.mobile;
 
 /**
- * Opção de seleção para o cliente mobile.
  *
  * @author Horacio Barros
  */

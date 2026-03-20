@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.exception;
 
 /**
- * Exceção para sessão encerrada ou conflito de sessão aberta.
  *
  * @author Horacio Barros
  */

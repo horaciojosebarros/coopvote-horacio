@@ -16,9 +16,6 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 /**
- * Testes de integração do fluxo de voto e resultado.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

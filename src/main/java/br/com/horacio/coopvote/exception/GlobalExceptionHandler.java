@@ -15,9 +15,6 @@ import java.time.LocalDateTime;
 import java.util.stream.Collectors;
 
 /**
- * Tratamento global de exceções da aplicação.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.exception;
 
 /**
- * Exceção para CPF inválido.
  *
  * @author Horacio Barros
  */

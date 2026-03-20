@@ -17,9 +17,6 @@ import java.time.Duration;
 import java.time.LocalDateTime;
 
 /**
- * Serviço responsável pela abertura e consulta de sessões de votação.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

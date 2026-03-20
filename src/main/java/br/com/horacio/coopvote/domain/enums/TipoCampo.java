@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.domain.enums;
 
 /**
- * Tipos de campos enviados ao cliente mobile.
  *
  * @author Horacio Barros
  */

@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.exception;
 
 /**
- * Exceção para associado sem permissão de voto.
  *
  * @author Horacio Barros
  */

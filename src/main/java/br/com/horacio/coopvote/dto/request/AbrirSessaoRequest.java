@@ -3,7 +3,6 @@ package br.com.horacio.coopvote.dto.request;
 import jakarta.validation.constraints.Min;
 
 /**
- * Requisição para abertura de sessão.
  *
  * @author Horacio Barros
  */

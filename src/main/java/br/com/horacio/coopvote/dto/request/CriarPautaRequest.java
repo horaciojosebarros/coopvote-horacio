@@ -4,8 +4,6 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
 /**
- * Requisição para criação de pauta.
- *
  * @author Horacio Barros
  */
 public class CriarPautaRequest {

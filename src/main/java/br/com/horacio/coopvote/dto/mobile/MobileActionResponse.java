@@ -4,7 +4,6 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * Ação executável pelo cliente mobile.
  *
  * @author Horacio Barros
  */

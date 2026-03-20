@@ -20,9 +20,6 @@ import org.springframework.transaction.annotation.Transactional;
 import java.time.LocalDateTime;
 
 /**
- * Serviço responsável pelo registro de votos e apuração.
- *
- * Desenvolvido por Horacio Barros.
  *
  * @author Horacio Barros
  */

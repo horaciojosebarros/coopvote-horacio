@@ -3,7 +3,6 @@ package br.com.horacio.coopvote.dto.mobile;
 import br.com.horacio.coopvote.domain.enums.TipoCampo;
 
 /**
- * Campo de formulário para o cliente mobile.
  *
  * @author Horacio Barros
  */

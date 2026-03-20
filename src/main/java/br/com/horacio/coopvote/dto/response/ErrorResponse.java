@@ -3,7 +3,6 @@ package br.com.horacio.coopvote.dto.response;
 import java.time.LocalDateTime;
 
 /**
- * Resposta padrão de erro.
  *
  * @author Horacio Barros
  */

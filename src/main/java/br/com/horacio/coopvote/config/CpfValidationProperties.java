@@ -4,10 +4,6 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.stereotype.Component;
 
 /**
- * Propriedades da validação fake de CPF.
- *
- * Desenvolvido por Horacio Barros.
- *
  * @author Horacio Barros
  */
 @Component

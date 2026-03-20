@@ -4,7 +4,6 @@ import br.com.horacio.coopvote.domain.enums.ResultadoVotacao;
 import br.com.horacio.coopvote.domain.enums.StatusSessao;
 
 /**
- * Resposta agregada de resultado da votação.
  *
  * @author Horacio Barros
  */

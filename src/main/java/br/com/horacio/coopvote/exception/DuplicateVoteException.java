@@ -1,7 +1,6 @@
 package br.com.horacio.coopvote.exception;
 
 /**
- * Exceção para voto duplicado.
  *
  * @author Horacio Barros
  */
