@@ -1,0 +1,34 @@
+### Desenvolvido por Horacio Barros
+
+### Criar pauta
+POST http://localhost:8080/api/v1/pautas
+Content-Type: application/json
+
+{
+  "titulo": "Aprovação do orçamento anual",
+  "descricao": "Pauta para aprovação do orçamento de 2026"
+}
+
+### Abrir sessão da pauta 1
+POST http://localhost:8080/api/v1/pautas/1/sessao
+Content-Type: application/json
+
+{
+  "duracaoSegundos": 90
+}
+
+### Registrar voto
+POST http://localhost:8080/api/v1/pautas/1/votos
+Content-Type: application/json
+
+{
+  "associadoId": "assoc-001",
+  "cpf": "52998224725",
+  "voto": "SIM"
+}
+
+### Consultar resultado
+GET http://localhost:8080/api/v1/pautas/1/resultado
+
+### Tela mobile home
+GET http://localhost:8080/api/v1/mobile/home

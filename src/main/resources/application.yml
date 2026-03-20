@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: coopvote-horacio
+  datasource:
+    url: jdbc:postgresql://localhost:5432/coopvote
+    username: coopvote
+    password: coopvote
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
+  error:
+    include-message: never
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    br.com.horacio.coopvote: INFO
+
+coopvote:
+  cpf-validation:
+    enabled: true
